@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Citizen Rescue - Live Tracking</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#5b403d",
+                        "primary-container": "#d32f2f",
+                        "outline": "#8f6f6c",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-high": "#eae7e7",
+                        "secondary-container": "#fec330",
+                        "background": "#fcf9f8",
+                        "on-tertiary-fixed": "#002204",
+                        "on-secondary-fixed-variant": "#5c4300",
+                        "on-secondary-fixed": "#261a00",
+                        "inverse-primary": "#ffb3ac",
+                        "primary-fixed-dim": "#ffb3ac",
+                        "secondary": "#795900",
+                        "on-secondary-container": "#6f5100",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f6f3f2",
+                        "on-error-container": "#93000a",
+                        "surface-tint": "#ba1a20",
+                        "primary": "#af101a",
+                        "on-primary-container": "#fff2f0",
+                        "tertiary": "#016619",
+                        "inverse-on-surface": "#f3f0ef",
+                        "on-surface": "#1b1c1c",
+                        "outline-variant": "#e4beba",
+                        "tertiary-fixed": "#9df898",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#82db7e",
+                        "on-primary-fixed-variant": "#930010",
+                        "surface": "#fcf9f8",
+                        "on-background": "#1b1c1c",
+                        "surface-dim": "#dcd9d9",
+                        "on-tertiary-container": "#daffd1",
+                        "surface-bright": "#fcf9f8",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "primary-fixed": "#ffdad6",
+                        "secondary-fixed": "#ffdfa0",
+                        "surface-variant": "#e5e2e1",
+                        "surface-container-highest": "#e5e2e1",
+                        "surface-container": "#f0eded",
+                        "tertiary-container": "#298030",
+                        "secondary-fixed-dim": "#f8bd2a",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-secondary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed": "#410003",
+                        "inverse-surface": "#303030"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased overflow-hidden">
+<!-- TopAppBar -->
+<header class="bg-[#fcf9f8] dark:bg-zinc-950 flex justify-between items-center px-6 h-20 w-full docked full-width top-0 sticky z-50 bg-[#f2efee] dark:bg-zinc-900 flat no shadows">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#af101a] dark:text-red-500 text-3xl" data-icon="emergency">emergency</span>
+<h1 class="font-['Inter'] font-black uppercase tracking-widest text-[1.375rem] text-[#af101a] dark:text-red-500">CITIZEN RESCUE</h1>
+</div>
+<div class="hidden md:flex items-center gap-8 font-['Inter'] font-bold text-[0.75rem] uppercase tracking-[0.05em]">
+<a class="text-[#af101a] dark:text-red-500 hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-transform active:scale-95 px-3 py-2 rounded" href="#">EMERGENCY</a>
+<a class="text-zinc-500 hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-transform active:scale-95 px-3 py-2 rounded" href="#">HISTORY</a>
+<a class="text-zinc-500 hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-transform active:scale-95 px-3 py-2 rounded" href="#">PROFILE</a>
+</div>
+<div class="md:hidden">
+<span class="material-symbols-outlined text-on-surface" data-icon="more_vert">more_vert</span>
+</div>
+</header>
+<!-- Main Content: Live Tracking Canvas -->
+<main class="relative h-[calc(100vh-160px)] md:h-[calc(100vh-80px)] w-full overflow-hidden bg-surface-container-low">
+<!-- Full Screen Map Background -->
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover grayscale-[0.2] contrast-[1.1]" data-alt="Detailed minimalist city street map from above with clean architectural lines and subtle elevation markers in clinical grey and white tones" data-location="New York City" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAY8zjwFL2yfJlaY8DZXx8Yqh18buXiaum6K2XkR4umjqgxDrj6xLiqIlkBcYdHO-xRA5vDQUQUTfSRd5VMt6WavlncDwrNSfQtdIFvG2R3ONKOiT3qjW5OfR76OMo1GRdc01pCVx4EB6TOhEv_Pw85TlbMEBERH-8OAnl4MPr0ouXj5aFe4iJH9jf5f9hu0-MdsuHlVCm0iaQ8sHmnz_O71KQm1hY6nccpJJBv_5lpmeBzXgGKxbNot9E0V1ruSU-ZG3tYieo2p0Ms"/>
+</div>
+<!-- Radical Functionalist Layout: Asymmetric Overlays -->
+<!-- Live Tracking Hero Header -->
+<div class="absolute top-8 left-8 z-10 pointer-events-none">
+<h2 class="font-['Inter'] font-black text-[3.5rem] leading-none tracking-tighter text-primary mix-blend-multiply opacity-90">
+                LIVE<br/>TRACKING
+            </h2>
+<div class="mt-2 flex items-center gap-2 bg-primary text-white px-3 py-1 rounded-sm w-fit font-bold text-xs tracking-widest uppercase">
+<span class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
+                Active Incident
+            </div>
+</div>
+<!-- Ambulance Location Marker (Visual Anchor) -->
+<div class="absolute top-1/2 left-1/3 -translate-x-1/2 -translate-y-1/2 z-20 flex flex-col items-center">
+<div class="bg-primary text-white p-3 rounded-full shadow-2xl ring-8 ring-primary/20">
+<span class="material-symbols-outlined text-3xl" data-icon="ambulance" style="font-variation-settings: 'FILL' 1;">ambulance</span>
+</div>
+<div class="mt-4 bg-surface-container-lowest/90 backdrop-blur-md px-4 py-2 rounded-lg shadow-sm border border-outline-variant/20">
+<p class="text-[0.75rem] font-black uppercase tracking-wider text-primary">Unit 702 (ALS)</p>
+<p class="text-xs font-bold text-on-surface-variant">45 MPH • EN ROUTE</p>
+</div>
+</div>
+<!-- User Location Marker -->
+<div class="absolute bottom-1/3 right-1/4 translate-x-1/2 z-20">
+<div class="relative">
+<div class="absolute -inset-8 bg-tertiary/10 rounded-full animate-ping"></div>
+<div class="bg-tertiary text-white p-2 rounded-full shadow-lg border-2 border-white relative z-10">
+<span class="material-symbols-outlined text-xl" data-icon="my_location">my_location</span>
+</div>
+</div>
+</div>
+<!-- Real-time Status Overlay (Bento-style Cards) -->
+<div class="absolute top-8 right-8 z-10 w-80 space-y-4">
+<!-- Time/Distance Card -->
+<div class="bg-surface-container-lowest/80 backdrop-blur-xl p-6 rounded-lg shadow-sm border-l-4 border-primary">
+<p class="text-[0.75rem] font-bold text-on-surface-variant uppercase tracking-widest mb-1">Estimated Arrival</p>
+<div class="flex items-baseline gap-2">
+<span class="text-4xl font-black text-on-surface">04</span>
+<span class="text-xl font-bold text-on-surface-variant">MIN</span>
+</div>
+<div class="mt-4 flex items-center justify-between text-on-surface-variant">
+<span class="text-[0.75rem] font-bold">DISTANCE</span>
+<span class="text-[0.75rem] font-bold text-primary">0.8 MILES</span>
+</div>
+</div>
+<!-- Ticker Status -->
+<div class="bg-secondary-container p-4 rounded-lg flex items-center gap-4">
+<span class="material-symbols-outlined text-on-secondary-container" data-icon="info" style="font-variation-settings: 'FILL' 1;">info</span>
+<p class="text-sm font-bold text-on-secondary-container leading-tight">Ambulance has entered your neighborhood zone.</p>
+</div>
+<!-- Patient Vitals Snapshot (Editorial Layout) -->
+<div class="bg-on-surface p-6 rounded-lg text-white">
+<div class="flex justify-between items-start mb-6">
+<div>
+<p class="text-[0.6rem] font-bold text-zinc-500 uppercase tracking-[0.2em]">Patient Case</p>
+<p class="text-lg font-bold">#CR-8829</p>
+</div>
+<span class="material-symbols-outlined text-zinc-500" data-icon="ecg">ecg</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<p class="text-[0.6rem] font-bold text-zinc-500 uppercase">Heart Rate</p>
+<p class="text-2xl font-black text-tertiary-fixed">82 <span class="text-[0.75rem] font-bold">BPM</span></p>
+</div>
+<div>
+<p class="text-[0.6rem] font-bold text-zinc-500 uppercase">SpO2</p>
+<p class="text-2xl font-black text-tertiary-fixed">98<span class="text-[0.75rem] font-bold">%</span></p>
+</div>
+</div>
+</div>
+</div>
+<!-- Floating Quick Action (Persistent Reality) -->
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-30 w-full max-w-md px-6">
+<button class="w-full bg-primary hover:bg-primary-container text-white py-6 rounded-xl font-black uppercase tracking-[0.2em] shadow-2xl flex items-center justify-center gap-4 transition-all active:scale-95 group">
+<span class="material-symbols-outlined group-hover:animate-pulse" data-icon="call" style="font-variation-settings: 'FILL' 1;">call</span>
+                Contact Dispatch
+            </button>
+</div>
+<!-- Map Controls -->
+<div class="absolute bottom-32 right-8 z-20 flex flex-col gap-2">
+<button class="w-12 h-12 bg-white rounded-lg shadow-md flex items-center justify-center text-on-surface hover:bg-zinc-50">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</button>
+<button class="w-12 h-12 bg-white rounded-lg shadow-md flex items-center justify-center text-on-surface hover:bg-zinc-50">
+<span class="material-symbols-outlined" data-icon="remove">remove</span>
+</button>
+<button class="w-12 h-12 bg-primary text-white rounded-lg shadow-md flex items-center justify-center hover:bg-primary-container">
+<span class="material-symbols-outlined" data-icon="near_me" style="font-variation-settings: 'FILL' 1;">near_me</span>
+</button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pt-2 pb-6 bg-[#fcf9f8] dark:bg-zinc-950/80 backdrop-blur-xl shadow-[0_-4px_32px_rgba(0,0,0,0.04)] border-t-0 md:hidden">
+<a class="flex flex-col items-center justify-center bg-[#d32f2f] text-white rounded-[0.375rem] px-6 py-3 font-['Inter'] font-bold text-[0.75rem] uppercase tracking-[0.05em] active:scale-98 transition-all duration-200" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="emergency_share" style="font-variation-settings: 'FILL' 1;">emergency_share</span>
+            EMERGENCY
+        </a>
+<a class="flex flex-col items-center justify-center text-zinc-500 px-6 py-3 font-['Inter'] font-bold text-[0.75rem] uppercase tracking-[0.05em] hover:text-[#af101a] active:scale-98 transition-all duration-200" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="history">history</span>
+            HISTORY
+        </a>
+<a class="flex flex-col items-center justify-center text-zinc-500 px-6 py-3 font-['Inter'] font-bold text-[0.75rem] uppercase tracking-[0.05em] hover:text-[#af101a] active:scale-98 transition-all duration-200" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+            PROFILE
+        </a>
+</nav>
+</body></html>

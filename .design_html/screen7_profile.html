@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Citizen Rescue - Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface-variant": "#5b403d",
+                    "primary-container": "#d32f2f",
+                    "outline": "#8f6f6c",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-high": "#eae7e7",
+                    "secondary-container": "#fec330",
+                    "background": "#fcf9f8",
+                    "on-tertiary-fixed": "#002204",
+                    "on-secondary-fixed-variant": "#5c4300",
+                    "on-secondary-fixed": "#261a00",
+                    "inverse-primary": "#ffb3ac",
+                    "primary-fixed-dim": "#ffb3ac",
+                    "secondary": "#795900",
+                    "on-secondary-container": "#6f5100",
+                    "on-error": "#ffffff",
+                    "surface-container-low": "#f6f3f2",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#ba1a20",
+                    "primary": "#af101a",
+                    "on-primary-container": "#fff2f0",
+                    "tertiary": "#016619",
+                    "inverse-on-surface": "#f3f0ef",
+                    "on-surface": "#1b1c1c",
+                    "outline-variant": "#e4beba",
+                    "tertiary-fixed": "#9df898",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed-dim": "#82db7e",
+                    "on-primary-fixed-variant": "#930010",
+                    "surface": "#fcf9f8",
+                    "on-background": "#1b1c1c",
+                    "surface-dim": "#dcd9d9",
+                    "on-tertiary-container": "#daffd1",
+                    "surface-bright": "#fcf9f8",
+                    "on-tertiary-fixed-variant": "#005312",
+                    "primary-fixed": "#ffdad6",
+                    "secondary-fixed": "#ffdfa0",
+                    "surface-variant": "#e5e2e1",
+                    "surface-container-highest": "#e5e2e1",
+                    "surface-container": "#f0eded",
+                    "tertiary-container": "#298030",
+                    "secondary-fixed-dim": "#f8bd2a",
+                    "on-primary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "on-secondary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed": "#410003",
+                    "inverse-surface": "#303030"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface selection:bg-primary-container selection:text-white">
+<!-- TopAppBar -->
+<header class="bg-[#fcf9f8] dark:bg-zinc-950 flex justify-between items-center px-6 h-20 w-full docked full-width top-0 sticky z-50">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#af101a] dark:text-red-500" data-icon="emergency">emergency</span>
+<h1 class="font-['Inter'] font-black uppercase tracking-widest text-[1.375rem] text-[#af101a] dark:text-red-500">CITIZEN RESCUE</h1>
+</div>
+<div class="hidden md:flex gap-8 items-center font-['Inter'] font-bold text-[0.75rem] uppercase tracking-[0.05em] text-zinc-500">
+<a class="hover:text-[#af101a] transition-colors" href="#">EMERGENCY</a>
+<a class="hover:text-[#af101a] transition-colors" href="#">HISTORY</a>
+<a class="text-[#af101a] dark:text-red-500 transition-colors" href="#">PROFILE</a>
+</div>
+</header>
+<main class="max-w-4xl mx-auto px-6 pt-8 pb-32">
+<!-- Editorial Header Section -->
+<div class="relative mb-12">
+<h2 class="text-[5rem] font-black leading-none opacity-[0.03] absolute -left-4 -top-8 select-none pointer-events-none uppercase">PROFILE</h2>
+<div class="relative z-10 flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+<div>
+<span class="text-[0.75rem] font-bold uppercase tracking-[0.2em] text-primary mb-2 block">ACCOUNT OVERVIEW</span>
+<h3 class="text-4xl font-black text-on-surface tracking-tight uppercase italic">PROFILE</h3>
+</div>
+<button class="bg-primary text-on-primary px-8 py-5 rounded-md flex items-center justify-center gap-3 font-bold uppercase tracking-widest text-[0.75rem] active:scale-95 transition-transform shadow-lg shadow-primary/20 min-h-[64px]">
+<span class="material-symbols-outlined" data-icon="edit">edit</span>
+                    Edit Profile
+                </button>
+</div>
+</div>
+<!-- Bento Grid Profile Content -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+<!-- User Core Info Card -->
+<div class="md:col-span-7 bg-surface-container-lowest p-8 rounded-xl flex flex-col gap-8 shadow-[0_4px_32px_rgba(0,0,0,0.02)]">
+<div class="flex items-center gap-6">
+<div class="w-24 h-24 rounded-md overflow-hidden bg-surface-container">
+<img alt="User avatar" class="w-full h-full object-cover" data-alt="Close up portrait of a serious middle-aged man with sharp features and short hair in a professional medical setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_UZ8Q82RN4kjlaHGBFXmwb50U2rxuE66l1gYdB33o_KQm2Ns9wdbVF4s_D-j9sPGGJNFb-rb8ozy0O0jJASpgNmN_VXiSG3beLSG-dGPI7vId_IwoS7qCT6lR41RV18hS0uFPYMj74Af9G_V2hWX63sMaiWugdf3ASVzFYn1Xy6ruK_PelB0kC3suCGTNavuzEy3SIziuIIbaMAA_PiXJGRUIe48e-dm5-_G_fH3oXVwCcP8aiZb31MrW5bjUjI2N7fo2yIynyflZ"/>
+</div>
+<div>
+<p class="text-[0.75rem] font-bold text-zinc-400 uppercase tracking-widest">CITIZEN ID: 08-3342</p>
+<p class="text-3xl font-black uppercase text-on-surface">JONATHAN REED</p>
+<p class="text-secondary font-bold">+1 (555) 234-8902</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 pt-4">
+<div class="bg-surface-container-low p-4 rounded-lg">
+<p class="text-[0.65rem] font-black text-zinc-500 uppercase tracking-widest mb-1">BLOOD TYPE</p>
+<p class="text-2xl font-black text-primary">A-POSITIVE</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-lg">
+<p class="text-[0.65rem] font-black text-zinc-500 uppercase tracking-widest mb-1">ALLERGIES</p>
+<p class="text-2xl font-black text-tertiary">PENICILLIN</p>
+</div>
+</div>
+</div>
+<!-- Urgent Metadata Card -->
+<div class="md:col-span-5 bg-surface-container-highest p-8 rounded-xl flex flex-col justify-center">
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="medical_information">medical_information</span>
+<div>
+<p class="text-[0.75rem] font-black uppercase tracking-widest text-zinc-600">PRIMARY HOSPITAL</p>
+<p class="text-lg font-bold leading-tight">ST. JUDE'S TRAUMA CENTER</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+<div>
+<p class="text-[0.75rem] font-black uppercase tracking-widest text-zinc-600">HOME ZONE</p>
+<p class="text-lg font-bold leading-tight">DOWNTOWN SECTOR 4</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Settings Sections -->
+<div class="md:col-span-12 mt-4 space-y-4">
+<!-- Emergency Contacts Section -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden">
+<div class="px-8 py-6 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="contact_emergency">contact_emergency</span>
+<h4 class="font-black uppercase tracking-widest text-sm">EMERGENCY CONTACTS</h4>
+</div>
+<button class="text-[0.75rem] font-bold text-primary flex items-center gap-1">
+                            ADD NEW <span class="material-symbols-outlined text-sm" data-icon="add_circle">add_circle</span>
+</button>
+</div>
+<div class="px-8 pb-8 space-y-2">
+<div class="bg-surface-container-lowest p-5 flex justify-between items-center rounded-lg hover:bg-white transition-colors cursor-pointer">
+<div>
+<p class="font-black text-on-surface uppercase tracking-tight">SARAH REED</p>
+<p class="text-sm text-zinc-500">SPOUSE • (555) 902-1142</p>
+</div>
+<span class="material-symbols-outlined text-zinc-300" data-icon="chevron_right">chevron_right</span>
+</div>
+<div class="bg-surface-container-lowest p-5 flex justify-between items-center rounded-lg hover:bg-white transition-colors cursor-pointer">
+<div>
+<p class="font-black text-on-surface uppercase tracking-tight">DR. MARCUS CHEN</p>
+<p class="text-sm text-zinc-500">PRIMARY PHYSICIAN • (555) 120-4493</p>
+</div>
+<span class="material-symbols-outlined text-zinc-300" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+</div>
+<!-- Medical Data Section -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden">
+<div class="px-8 py-6 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="database">database</span>
+<h4 class="font-black uppercase tracking-widest text-sm">PRE-SAVED PATIENT DATA</h4>
+</div>
+<div class="px-8 pb-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="bg-surface-container-lowest p-6 rounded-lg flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-zinc-400" data-icon="ecg">ecg</span>
+<span class="bg-secondary-container text-on-secondary-container text-[0.6rem] font-black px-2 py-1 rounded uppercase">MANAGE</span>
+</div>
+<p class="font-black text-sm uppercase tracking-widest">Chronic Conditions</p>
+<p class="text-xs text-zinc-500 leading-relaxed">Asthma (Mild), Hypertension. Managed via daily prescription.</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-lg flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-zinc-400" data-icon="pill">pill</span>
+<span class="bg-secondary-container text-on-secondary-container text-[0.6rem] font-black px-2 py-1 rounded uppercase">MANAGE</span>
+</div>
+<p class="font-black text-sm uppercase tracking-widest">Current Medications</p>
+<p class="text-xs text-zinc-500 leading-relaxed">Lisinopril 10mg, Albuterol Rescue Inhaler.</p>
+</div>
+</div>
+</div>
+<!-- Privacy & Data -->
+<div class="flex justify-center py-8">
+<button class="text-[0.7rem] font-bold text-zinc-400 uppercase tracking-[0.2em] hover:text-primary transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="verified_user">verified_user</span>
+                        ENCRYPTED DATA PROTOCOL ACTIVE
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden bg-[#fcf9f8] dark:bg-zinc-950/80 backdrop-blur-xl fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pt-2 pb-6 shadow-[0_-4px_32px_rgba(0,0,0,0.04)] font-['Inter'] font-bold text-[0.75rem] uppercase tracking-[0.05em]">
+<a class="flex flex-col items-center justify-center text-zinc-500 px-6 py-3 hover:text-[#af101a] active:scale-98 transition-all duration-200" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="emergency_share">emergency_share</span>
+            EMERGENCY
+        </a>
+<a class="flex flex-col items-center justify-center text-zinc-500 px-6 py-3 hover:text-[#af101a] active:scale-98 transition-all duration-200" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="history">history</span>
+            HISTORY
+        </a>
+<a class="flex flex-col items-center justify-center bg-[#d32f2f] text-white rounded-[0.375rem] px-6 py-3 active:scale-98 transition-all duration-200" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+            PROFILE
+        </a>
+</nav>
+</body></html>

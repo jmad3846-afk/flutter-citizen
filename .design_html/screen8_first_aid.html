@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>First Aid Guide - Citizen Rescue EMS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-container": "#298030",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "inverse-on-surface": "#f3f0ef",
+                        "surface-container-highest": "#e5e2e1",
+                        "on-background": "#1b1c1c",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed": "#261a00",
+                        "inverse-surface": "#303030",
+                        "tertiary": "#016619",
+                        "outline-variant": "#e4beba",
+                        "on-error-container": "#93000a",
+                        "surface-container": "#f0eded",
+                        "surface": "#fcf9f8",
+                        "primary-fixed-dim": "#ffb3ac",
+                        "secondary-container": "#fec330",
+                        "primary-fixed": "#ffdad6",
+                        "surface-tint": "#ba1a20",
+                        "on-primary-fixed": "#410003",
+                        "surface-container-high": "#eae7e7",
+                        "on-error": "#ffffff",
+                        "surface-variant": "#e5e2e1",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-container": "#6f5100",
+                        "on-tertiary-container": "#daffd1",
+                        "on-primary-fixed-variant": "#930010",
+                        "secondary-fixed-dim": "#f8bd2a",
+                        "on-surface-variant": "#5b403d",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#dcd9d9",
+                        "secondary-fixed": "#ffdfa0",
+                        "error": "#ba1a1a",
+                        "on-surface": "#1b1c1c",
+                        "primary-container": "#d32f2f",
+                        "on-secondary-fixed-variant": "#5c4300",
+                        "on-tertiary-fixed": "#002204",
+                        "surface-bright": "#fcf9f8",
+                        "tertiary-fixed": "#9df898",
+                        "surface-container-low": "#f6f3f2",
+                        "secondary": "#795900",
+                        "tertiary-fixed-dim": "#82db7e",
+                        "outline": "#8f6f6c",
+                        "on-primary-container": "#fff2f0",
+                        "on-secondary": "#ffffff",
+                        "primary": "#af101a",
+                        "background": "#fcf9f8",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#ffb3ac"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#fcf9f8] dark:bg-stone-950 flex items-center px-4 py-4 h-16 transition-transform duration-150 active:scale-95">
+<div class="flex items-center w-full max-w-7xl mx-auto gap-4">
+<button class="p-2 hover:bg-stone-200 dark:hover:bg-stone-800 rounded-full transition-colors">
+<span class="material-symbols-outlined text-[#af101a] dark:text-[#d32f2f] text-2xl">arrow_back</span>
+</button>
+<h1 class="font-['Inter'] font-bold text-2xl tracking-tight text-[#af101a] dark:text-[#d32f2f]">First Aid Guide</h1>
+</div>
+</header>
+<main class="pt-20 pb-28 px-4 max-w-2xl mx-auto space-y-8">
+<!-- Emergency Filter Ticker -->
+<section class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
+<span class="bg-primary text-on-primary px-4 py-2 rounded-lg text-[10px] font-bold uppercase tracking-widest whitespace-nowrap">Critical</span>
+<span class="bg-surface-container-highest text-on-surface-variant px-4 py-2 rounded-lg text-[10px] font-bold uppercase tracking-widest whitespace-nowrap">Trauma</span>
+<span class="bg-surface-container-highest text-on-surface-variant px-4 py-2 rounded-lg text-[10px] font-bold uppercase tracking-widest whitespace-nowrap">Respiratory</span>
+<span class="bg-surface-container-highest text-on-surface-variant px-4 py-2 rounded-lg text-[10px] font-bold uppercase tracking-widest whitespace-nowrap">Cardiac</span>
+</section>
+<!-- Cardiac Arrest Card -->
+<article class="bg-surface-container-lowest overflow-hidden shadow-[0_-4px_32px_rgba(0,0,0,0.04)] rounded-xl border-l-8 border-primary">
+<div class="p-6">
+<div class="flex justify-between items-start mb-6">
+<div>
+<span class="bg-primary-container text-on-primary-container px-2 py-0.5 text-[10px] font-black uppercase tracking-tighter rounded">Immediate</span>
+<h2 class="text-3xl font-black mt-2 tracking-tight">Cardiac Arrest (CPR)</h2>
+</div>
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">monitor_heart</span>
+</div>
+<div class="space-y-4">
+<div class="flex gap-4 items-start p-4 bg-surface-container-low rounded-lg transition-all active:scale-98">
+<span class="text-3xl font-black text-primary/30">01</span>
+<p class="font-bold text-lg leading-tight">Check pulse and airway. If no response, call 911 immediately.</p>
+</div>
+<div class="flex gap-4 items-start p-4 bg-surface-container-low rounded-lg transition-all active:scale-98">
+<span class="text-3xl font-black text-primary/30">02</span>
+<p class="font-bold text-lg leading-tight text-primary">Start chest compressions: 100-120 bpm at 2 inches depth.</p>
+</div>
+<div class="flex gap-4 items-start p-4 bg-surface-container-low rounded-lg transition-all active:scale-98">
+<span class="text-3xl font-black text-primary/30">03</span>
+<p class="font-bold text-lg leading-tight">Use an AED as soon as available. Follow voice prompts exactly.</p>
+</div>
+</div>
+</div>
+<div class="bg-primary text-on-primary p-4 flex justify-between items-center">
+<span class="text-[10px] font-bold uppercase tracking-[0.2em]">Metronome Active</span>
+<span class="material-symbols-outlined animate-pulse">timer</span>
+</div>
+</article>
+<!-- Severe Bleeding Card -->
+<article class="bg-surface-container-lowest overflow-hidden shadow-[0_-4px_32px_rgba(0,0,0,0.04)] rounded-xl border-l-8 border-primary">
+<div class="p-6">
+<div class="flex justify-between items-start mb-6">
+<div>
+<span class="bg-primary-container text-on-primary-container px-2 py-0.5 text-[10px] font-black uppercase tracking-tighter rounded">Critical</span>
+<h2 class="text-3xl font-black mt-2 tracking-tight">Severe Bleeding</h2>
+</div>
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">bloodtype</span>
+</div>
+<div class="space-y-4">
+<div class="flex gap-4 items-start p-4 bg-surface-container-low rounded-lg transition-all active:scale-98">
+<span class="text-3xl font-black text-primary/30">01</span>
+<p class="font-bold text-lg leading-tight">Apply direct pressure to the wound with sterile gauze or clean cloth.</p>
+</div>
+<div class="flex gap-4 items-start p-4 bg-surface-container-low rounded-lg transition-all active:scale-98">
+<span class="text-3xl font-black text-primary/30">02</span>
+<p class="font-bold text-lg leading-tight">Maintain pressure. Do not lift cloth to check if bleeding stopped.</p>
+</div>
+<div class="flex gap-4 items-start p-4 bg-surface-container-low rounded-lg transition-all active:scale-98">
+<span class="text-3xl font-black text-primary/30">03</span>
+<p class="font-bold text-lg leading-tight text-primary">If blood soaks through, add more layers. Apply tourniquet if on limb.</p>
+</div>
+</div>
+</div>
+</article>
+<!-- Choking Card -->
+<article class="bg-surface-container-lowest overflow-hidden shadow-[0_-4px_32px_rgba(0,0,0,0.04)] rounded-xl border-l-8 border-secondary">
+<div class="p-6">
+<div class="flex justify-between items-start mb-6">
+<div>
+<span class="bg-secondary-container text-on-secondary-container px-2 py-0.5 text-[10px] font-black uppercase tracking-tighter rounded">Airway</span>
+<h2 class="text-3xl font-black mt-2 tracking-tight">Choking (Adult)</h2>
+</div>
+<span class="material-symbols-outlined text-secondary text-4xl" style="font-variation-settings: 'FILL' 1;">air</span>
+</div>
+<div class="space-y-4">
+<div class="flex gap-4 items-start p-4 bg-surface-container-low rounded-lg transition-all active:scale-98">
+<span class="text-3xl font-black text-secondary/30">01</span>
+<p class="font-bold text-lg leading-tight">Stand behind the person. Wrap arms around their waist.</p>
+</div>
+<div class="flex gap-4 items-start p-4 bg-surface-container-low rounded-lg transition-all active:scale-98">
+<span class="text-3xl font-black text-secondary/30">02</span>
+<p class="font-bold text-lg leading-tight">Make a fist. Place it just above the navel, below the ribs.</p>
+</div>
+<div class="flex gap-4 items-start p-4 bg-surface-container-low rounded-lg transition-all active:scale-98">
+<span class="text-3xl font-black text-secondary/30">03</span>
+<p class="font-bold text-lg leading-tight text-secondary">Perform 5 quick, upward abdominal thrusts (Heimlich).</p>
+</div>
+</div>
+</div>
+</article>
+<!-- Chemical Burns Card -->
+<article class="bg-surface-container-lowest overflow-hidden shadow-[0_-4px_32px_rgba(0,0,0,0.04)] rounded-xl border-l-8 border-secondary">
+<div class="p-6">
+<div class="flex justify-between items-start mb-6">
+<div>
+<span class="bg-secondary-container text-on-secondary-container px-2 py-0.5 text-[10px] font-black uppercase tracking-tighter rounded">Hazard</span>
+<h2 class="text-3xl font-black mt-2 tracking-tight">Chemical Burns</h2>
+</div>
+<span class="material-symbols-outlined text-secondary text-4xl" style="font-variation-settings: 'FILL' 1;">science</span>
+</div>
+<div class="space-y-4">
+<div class="flex gap-4 items-start p-4 bg-surface-container-low rounded-lg transition-all active:scale-98">
+<span class="text-3xl font-black text-secondary/30">01</span>
+<p class="font-bold text-lg leading-tight">Brush off dry chemicals with gloved hands or cloth.</p>
+</div>
+<div class="flex gap-4 items-start p-4 bg-surface-container-low rounded-lg transition-all active:scale-98">
+<span class="text-3xl font-black text-secondary/30">02</span>
+<p class="font-bold text-lg leading-tight text-secondary">Flush area with cool running water for at least 20 minutes.</p>
+</div>
+<div class="flex gap-4 items-start p-4 bg-surface-container-low rounded-lg transition-all active:scale-98">
+<span class="text-3xl font-black text-secondary/30">03</span>
+<p class="font-bold text-lg leading-tight">Remove contaminated clothing and jewelry while flushing.</p>
+</div>
+</div>
+</div>
+</article>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-6 pb-4 bg-[#fcf9f8] dark:bg-stone-950 z-50 h-20 shadow-[0_-4px_32px_rgba(0,0,0,0.04)]">
+<!-- Active Tab: Dispatch (closest intent for emergency screen) -->
+<button class="flex flex-col items-center justify-center bg-[#f2efee] dark:bg-stone-800 text-[#af101a] rounded-lg px-3 py-1 transition-all active:scale-98">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">emergency</span>
+<span class="font-['Inter'] font-medium text-[10px] uppercase tracking-[0.05em] mt-1">Dispatch</span>
+</button>
+<!-- Inactive Tab: Protocols -->
+<button class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 hover:text-[#af101a] transition-all active:scale-98">
+<span class="material-symbols-outlined text-2xl">medical_services</span>
+<span class="font-['Inter'] font-medium text-[10px] uppercase tracking-[0.05em] mt-1">Protocols</span>
+</button>
+<!-- Inactive Tab: Vitals -->
+<button class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 hover:text-[#af101a] transition-all active:scale-98">
+<span class="material-symbols-outlined text-2xl">monitor_heart</span>
+<span class="font-['Inter'] font-medium text-[10px] uppercase tracking-[0.05em] mt-1">Vitals</span>
+</button>
+<!-- Inactive Tab: Settings -->
+<button class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 hover:text-[#af101a] transition-all active:scale-98">
+<span class="material-symbols-outlined text-2xl">settings</span>
+<span class="font-['Inter'] font-medium text-[10px] uppercase tracking-[0.05em] mt-1">Settings</span>
+</button>
+</nav>
+</body></html>
